@@ -1,3 +1,5 @@
+
+
 # Ease.NET
 
 ![banner](https://raw.githubusercontent.com/chivandikwa/Ease/main/banner.png)
@@ -321,7 +323,7 @@ var team = A.Team.With(x => x.Name, teamName)
     .WithMany(x => x.Users, A.User.ThatIsValid());
 ```
 
-✅ **DO** as a requirement, override the `CreateInstance()` method when the object being created does not have a parameterless ctor of when properties do not match what was set, for example for objects that simulate property bags.
+✅ **DO** as a requirement, override the `CreateInstance()` method when the object being created does not have a parameterless ctor or when properties do not match what was set, for example for objects that simulate property bags.
 
 ```csharp
 protected override User CreateInstance()
